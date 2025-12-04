@@ -1,0 +1,16 @@
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+
+# IDE settings (IntelliJ / Eclipse / VS Code)
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+out/
+target/
